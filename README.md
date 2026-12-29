@@ -6,9 +6,16 @@ Unofficial ROM builds for the Google Pixel 2 XL (`taimen`) only. Not for the Pix
 
 Downloads: [Releases](https://github.com/satay78/taimen-releases/releases) (mirror: [SourceForge](https://sourceforge.net/projects/android-revival/files/taimen/lineage-23.2/))
 
-**Working:** Wi-Fi, Bluetooth scanning, camera (photo and video), audio (speaker and microphone), GPS
+**Working:** Wi-Fi, Bluetooth (scanning, audio and pairing via Settings), camera (photo and video), audio (speaker and microphone), GPS, SMS (send and receive), mobile data and Active Edge
 
-**Not tested:** calls, SMS, mobile data (no SIM); Bluetooth pairing and audio; NFC tags; fingerprint enrolment; Active Edge
+Outgoing call connected; incoming call answered with the screen locked.
+
+**Not verified:** Call audio (including Bluetooth), VoLTE, NFC tags and fingerprint enrolment
+
+**Known issues:**
+- Incoming call with the screen unlocked: no answer controls.
+- Settings may freeze.
+- Quick Settings > Add new device is unresponsive. Use Settings > Connected devices > Pair new device.
 
 ### Install (clean flash)
 
