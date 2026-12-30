@@ -38,7 +38,7 @@ USB debugging is on at first boot; a computer can only connect after you tap All
 
 ### Report issues
 
-Open a [GitHub Issue](https://github.com/satay78/taimen-releases/issues), with a logcat.
+Report issues with a logcat in the [XDA thread](https://xdaforums.com/t/rom-unofficial-alpha-16-lineageos-23-2-for-pixel-2-xl-taimen.4815686/) or [GitHub Issues](https://github.com/satay78/taimen-releases/issues).
 
 ### Source
 
