@@ -6,6 +6,13 @@ Unofficial ROM builds for the Google Pixel 2 XL (`taimen`) only. Not for the Pix
 
 Downloads: [Releases](https://github.com/satay78/taimen-releases/releases) (mirror: [SourceForge](https://sourceforge.net/projects/android-revival/files/taimen/lineage-23.2/))
 
+SourceForge files for Pixel 2 XL:
+
+- [ROM ZIP](https://sourceforge.net/projects/android-revival/files/taimen/lineage-23.2/lineage-23.2-20261227-UNOFFICIAL-satay78-taimen.zip/download)
+- [SHA256SUMS](https://sourceforge.net/projects/android-revival/files/taimen/lineage-23.2/SHA256SUMS/download)
+
+Do not use the project-wide Download Latest Version button. It can select a build for another device.
+
 **Working:** Wi-Fi, Bluetooth (scanning, audio and pairing via Settings), camera (photo and video), audio (speaker and microphone), GPS, SMS (send and receive), mobile data and Active Edge
 
 Outgoing call connected; incoming call answered with the screen locked.
@@ -20,13 +27,20 @@ Outgoing call connected; incoming call answered with the screen locked.
 
 ### Install (clean flash)
 
-This erases the phone. Before you start:
+This erases the phone. Before any firmware, bootloader, recovery, wipe or repartition steps, follow these preparations. If the phone is managed by an organization, follow its administrator's instructions.
+
+1. Back up your data off the phone and verify that you can access or restore the data from that backup.
+2. Verify that you can sign in to each Google account from another device and use a second factor or recovery method without this phone.
+
+If you cannot verify the backup or alternate account access, stop without removing accounts or proceeding. Once both are verified, remove the Google accounts from the phone.
+
+Download the ROM ZIP, SHA256SUMS and the boot image into the same directory. Run `sha256sum -c SHA256SUMS` and verify that each file reports `OK` before flashing. The command may report missing files listed in SHA256SUMS that you do not need.
+
+Before you start:
 
 - Install the latest stock Android 11 firmware first, as the [LineageOS install guide](https://wiki.lineageos.org/devices/taimen/install/) requires (our phone ran `RP1A.201005.004.A1`).
 - Unlock the bootloader. Unlocking erases the phone. Leave it unlocked: locking it again is not supported.
 - The phone needs the AR Project Studio `repartition-taimen-v14` partition table. If it does not have it yet, follow the Repartition part of the [author's guide](https://github.com/AR-Project-Studio/instalation_guide_wahoo/blob/main/taimen/taimen.md#repartition), which uses TWRP and erases the phone. Get [`repartition-taimen-v14.zip`](https://github.com/AR-Project-Studio/repartition_device_google_wahoo/releases/download/v14/repartition-taimen-v14.zip) from the author and check its SHA-256 before you flash it: `76ca41542ca529b3f8347ed77dba18f6adc8a266002b20ee2cdb504ad6fecf4b`.
-
-Check your download with `sha256sum -c SHA256SUMS`.
 
 1. Run `adb reboot bootloader`. Without adb: power off, then hold Volume Down and press Power.
 2. Flash the boot image, which holds the recovery: `fastboot flash boot lineage-23.2-20261227-UNOFFICIAL-satay78-taimen-boot.img`
