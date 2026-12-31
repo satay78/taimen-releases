@@ -13,6 +13,7 @@ Outgoing call connected; incoming call answered with the screen locked.
 **Not verified:** Call audio (including Bluetooth), VoLTE, NFC tags and fingerprint enrolment
 
 **Known issues:**
+- Fingerprint setup: PIN may not save. Check that unlocking requires your PIN before relying on it.
 - Incoming call with the screen unlocked: no answer controls.
 - Settings may freeze.
 - Quick Settings > Add new device is unresponsive. Use Settings > Connected devices > Pair new device.
